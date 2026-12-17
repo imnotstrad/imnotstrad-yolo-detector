@@ -83,9 +83,3 @@ src/main/resources/           ONNX models, COCO class names, sample images
 model.properties              active model + thresholds
 docs/                         annotated demo photos used in this README
 ```
-
-## Credits
-
-- Built on [jhgan00/java-ort-example-yolov5](https://github.com/jhgan00/java-ort-example-yolov5).
-- [YOLOv8](https://github.com/ultralytics/ultralytics) by Ultralytics.
-- [ONNX Runtime](https://onnxruntime.ai/) and [OpenCV](https://opencv.org/).
